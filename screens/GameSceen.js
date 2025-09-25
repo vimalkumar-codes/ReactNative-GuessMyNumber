@@ -1,7 +1,7 @@
-import React from "react";
+import { Text } from "react-native";
 
 function GameSceen() {
-  return <div>GameSceen</div>;
+  return <Text>GameSceen</Text>;
 }
 
 export default GameSceen;
