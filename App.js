@@ -27,7 +27,7 @@ export default function App() {
       >
         <SafeAreaView style={styles.rootScreen}>
           {userNumber ? (
-            <GameSceen />
+            <GameSceen userNumber={userNumber} />
           ) : (
             <StartGameScreen onPickNumber={pickedNumberHandler} />
           )}
