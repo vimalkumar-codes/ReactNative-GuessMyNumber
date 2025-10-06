@@ -1,5 +1,6 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import Colors from "../constants/color";
+import Colors from "../../constants/color";
+Colors;
 
 function PrimaryButton({ children, onPress }) {
   return (
