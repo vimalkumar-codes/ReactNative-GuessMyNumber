@@ -1,7 +1,7 @@
-import React from "react";
+import { View } from "react-native";
 
 function GameOverScreen() {
-  return <div>GameOverScreen</div>;
+  return <View>GameOverScreen</View>;
 }
 
 export default GameOverScreen;
